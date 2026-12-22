@@ -1,4 +1,4 @@
-تمام، هجهزلك الكود كامل وفيه روابط الصور، تقدر تنسخه وتحطه في ملفك، وإن شاء الله تظهر الصور على طول.
+حاضر، هبعتهولك كامل هنا على طول. انسخه وحطه في ملفك على جود هاب عشان الموقع يتحدث.
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -11,6 +11,7 @@
     </style>
 </head>
 <body>
+
     <div id="products"></div>
 
     <script>
@@ -25,23 +26,23 @@
                 id: 2,
                 name: 'غسالة ال جي (LG)',
                 price: '27,900 ج.م',
-                image: 'https://images.unsplash.com/photo-1626806787461-102c1b38f8b7?w=500&auto=format&fit=crop&q=60'
+                image: 'https://images.unsplash.com/photo-1626808787461-102c1b38f8b7?w=500&auto=format&fit=crop&q=60'
             },
             {
                 id: 3,
                 name: 'ميكروويف شارب (SHARP)',
-                price: '5,400 ج.م',
-                image: 'https://images.unsplash.com/photo-1585672305371-9fa15f5b72a7?w=500&auto=format&fit=crop&q=60'
+                price: '5400 ج.م',
+                image: 'https://images.unsplash.com/photo-1585672305371-9fa15f5fb72a?w=500&auto=format&fit=crop&q=60'
             }
         ];
 
         function displayProducts() {
             const container = document.getElementById('products');
-            container.innerHTML = products.map(p => `
+            container.innerHTML = products.map(product => `
                 <div class="product">
-                    <img src="${p.image}" alt="${p.name}">
-                    <h3>${p.name}</h3>
-                    <p>${p.price}</p>
+                    <img src="${product.image}" alt="${product.name}">
+                    <h3>${product.name}</h3>
+                    <p>${product.price}</p>
                 </div>
             `).join('');
         }
